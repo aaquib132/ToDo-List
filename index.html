@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-List</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <h1 class="head-title">My To-Do List</h1>
+        <p class="subHead">Stay organized and productive!</p>
+    </header>
+    <section class="card">
+                
+                <div class="track-bar">
+                    <div class="left-upper">
+                    <h1>Task Tracker</h1>
+                    <p>Keep it up!</p>
+                    <input type="range" min="0" max="100" value="0" class="progress-bar">
+                    </div>
+                    
+                    <div class="task-count">
+                    <h2>0/0</h2>
+                    </div>
+                </div>
+                
+
+                <div class="input-bar">
+                    <input type="text" placeholder="Add a new task" class="input-text">
+                    <button class="add-btn" id="task-add">+</button>
+                </div>
+
+                <div class="task-list"></div>
+                
+    </section>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+</body>
+</html>
