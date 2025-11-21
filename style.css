@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 20px;
+    background-image: linear-gradient(to top, #9890e3 0%, #b1f4cf 100%);
+    
+}
+
+header{
+    text-align: center;
+}
+header h1{
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    color: #020431;
+}
+header p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #020431;
+}
+section{
+    background: #020431;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    width: 40%;
+}
+
+.left-upper{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.track-bar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 2px solid #979af8;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.track-bar h1{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.track-bar p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #d1d1d1;
+}
+
+
+.progress-bar {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 200%;
+    height: 10px;
+    border-radius: 5px;
+    background: #404258;  
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress-bar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+            appearance: none;
+    width: 0;
+    height: 0;
+    background: transparent;
+    border: none;
+}
+
+.progress-bar::-webkit-slider-runnable-track {
+    height: 10px;
+    background: linear-gradient(
+        to right,
+        #3ff8f9 var(--progress, 0%),
+        #404258 var(--progress, 0%)
+    );
+}
+
+
+
+.task-count{
+    background-color: #868bff;
+    border-radius: 50%;
+    padding: 27px 25px;
+}
+
+.input-bar{
+    display: flex;
+    margin-bottom: 20px;
+}
+ .input-text{
+    flex: 1;
+    background: #171c48;
+    padding: 10px;
+    border: 1px solid #979af8;
+    border-radius: 15px;
+    font-size: 16px;
+    outline: none;
+}
+
+input::placeholder{
+    color: #c4c2c2;
+}
+.add-btn{
+    background-color: #6a6eca;
+    border: none;
+    padding: 10px 18px;
+    margin-left: 10px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    color: #fafbff;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.task-list{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    /* background: #171c48; */
+
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.listItem{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    vertical-align: middle;
+    background: #171c48;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    margin-left: 0px;
+    width: 100%;
+
+}
+
+.task-item{
+    display: flex;
+    align-items: flex-start;
+    
+}
+.task-text{
+    flex: 1;
+    margin-left: 10px;
+    font-size: 13px;
+}
+
+.icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bx-edit{
+    font-size: 20px;
+    color: #6a6eca;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.bx-trash{
+    font-size: 20px;
+    color: #ff6b6b;
+    cursor: pointer;
+}
+
+.task-item input[type="checkbox"]{
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #3ff8f9;
+}
+.task-item input[type="checkbox"]:checked ~ .task-text{
+    text-decoration: line-through;
+    color: #888888;
+}
